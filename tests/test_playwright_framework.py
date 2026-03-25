@@ -22,7 +22,7 @@ def test_api_response(playwright: Playwright, browserSetup, user_cred):
     # Create Order and capture OrderID
     api_utils = APIUtils()
     orderId = api_utils.create_order(playwright, user_cred)
-    # print(f"OrderID1: {orderId}")
+    print(f"OrderID1: {orderId}")
 
     # Login and check OrderID of last placed order
     login_page = LoginPage(browserSetup)
