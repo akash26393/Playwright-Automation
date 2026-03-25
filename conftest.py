@@ -20,7 +20,7 @@ def browserSetup(playwright, request):
     """
     browser_name = request.config.getoption("--browser_name")
     if browser_name == "chromium":
-        browser = playwright.chromium.launch(headless=False)
+        browser = playwright.chromium.launch(headless=True)
     elif browser_name == "firefox":
         browser = playwright.firefox.launch(headless=False)
     elif browser_name == "webkit":
