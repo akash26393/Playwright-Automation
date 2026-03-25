@@ -1,0 +1,12 @@
+{
+  "user_cred" : [{
+    "user_email": "patelakash@zoho.com",
+    "user_password": "Test_Test1",
+    "scenario": "Valid"
+  },
+  {
+    "user_email": "patelakash@zoho.com",
+    "user_password": "Test_Test2",
+    "scenario": "Invalid"
+  }]
+}
